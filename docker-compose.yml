@@ -1,0 +1,20 @@
+services:
+  db:
+    image: mysql:8.4
+    environment:
+      MYSQL_DATABASE: hcp_crm
+      MYSQL_USER: hcp_user
+      MYSQL_PASSWORD: hcp_password
+      MYSQL_ROOT_PASSWORD: root_password
+    ports:
+      - "3306:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-u", "hcp_user", "-phcp_password"]
+      interval: 5s
+      timeout: 5s
+      retries: 8
+
+volumes:
+  mysql_data:

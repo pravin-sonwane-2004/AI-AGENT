@@ -1,0 +1,45 @@
+# Always ignore sensitive information and API keys
+.env
+.env.local
+.env.*.local
+
+# Operating System system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Common IDEs and editors configuration folders
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Node.js dependencies and logs
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Python compiled files and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+
+# Java compiled files and build artifacts
+*.class
+*.jar
+*.war
+target/
+
+# General build outputs and log files
+dist/
+build/
+out/
+*.log
