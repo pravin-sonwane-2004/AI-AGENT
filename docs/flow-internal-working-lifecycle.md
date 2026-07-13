@@ -140,7 +140,7 @@ Backend lifecycle:
 11. If the tool marks `should_save`, the draft is persisted to MySQL.
 12. A response is returned with assistant text, updated draft, and tool-call activity.
 
-Abbreviated response body:
+Response body:
 
 ```json
 {
@@ -159,11 +159,7 @@ Abbreviated response body:
       "name": "log_interaction",
       "action": "create_draft",
       "message": "Interaction details extracted into the form.",
-      "patch": {
-        "hcp_name": "Dr. Smith",
-        "product_discussed": "Product X",
-        "sentiment": "Positive"
-      }
+      "patch": {}
     }
   ]
 }
